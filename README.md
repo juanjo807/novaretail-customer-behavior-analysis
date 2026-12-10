@@ -2,9 +2,9 @@
 
 Análisis exploratorio de **15,000 clientes** de un comercio electrónico en Latinoamérica, con Python.
 
-### 📓 [Ver el análisis completo](S8_Student_Version-Project-NovaRetail.ipynb)
+### 📓 [Ver el análisis completo](https://github.com/juanjo807/novaretail-customer-behavior-analysis/blob/main/S8%20Student%20Version-Project-NovaRetail.ipynb)
 
-¿No carga? [Ábrelo en nbviewer](https://nbviewer.org/github/juanjo807/novaretail-customer-behavior/blob/main/S8_Student_Version-Project-NovaRetail.ipynb)
+¿No carga? [Ábrelo en nbviewer](https://nbviewer.org/github/juanjo807/novaretail-customer-behavior-analysis/blob/main/S8%20Student%20Version-Project-NovaRetail.ipynb)
 
 ## 🎯 Pregunta de negocio
 
