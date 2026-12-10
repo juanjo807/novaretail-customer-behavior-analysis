@@ -31,9 +31,9 @@ Las **compras mensuales** son el factor más asociado al ingreso anual (r = 0.97
 
 ## 📊 Visualizaciones
 
-![Heatmap de correlación](images/heatmap.png)
+![Heatmap de correlación](heatmap.png)
 
-![Scatterplots de pares clave](images/scatterplots.png)
+![Scatterplots de pares clave](scatterplots.png)
 
 ## 🛠️ Habilidades aplicadas
 
